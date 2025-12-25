@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+.header {
+    background-image: linear-gradient(to right, rgb(152, 7, 165), rgb(241, 37, 244));
+}
+
+@media screen and (max-width: 400px) {
+    .header {
+        display: block;
+        padding: 20px;
+    }
+
+    .logo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .nav {
+        padding-top: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .nav_list {
+        display: flex;
+        gap: 10px !important;
+    }
+
+    .nav_item {
+        border: 1px solid wheat;
+        padding: 5px 10px;
+        border-radius: 7px;
+        background-image: linear-gradient(
+          to right,
+          rgb(124 94 243),
+          rgb(185 82 216)
+        );
+    }
+}
